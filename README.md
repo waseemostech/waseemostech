@@ -1,16 +1,27 @@
-## Hi there 👋
+# Muhammad Waseem Akram
 
-<!--
-**waseemostech/waseemostech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software all-rounder** · Security tooling · AI agents · Reverse engineering
 
-Here are some ideas to get you started:
+I build security-focused developer tools and practical automation. My work centers on Rust, Elixir, React, AI agents, and proof-driven security research.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Focus
+
+- Building **Auto Bug Finder**
+- Designing AI-assisted security tooling
+- Rust and Elixir systems
+- Reverse engineering and defensive security
+
+## Tech
+
+`Rust` `Elixir` `React` `Security` `AI Agents` `Reverse Engineering` `Automation`
+
+## Principles
+
+- Proof over demos
+- Clear, reproducible results
+- Practical tools over vanity projects
+- Security-first engineering
+
+---
+
+Open to security engineering, tooling, and independent product collaborations.
