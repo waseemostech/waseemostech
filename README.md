@@ -1,26 +1,27 @@
 # Muhammad Waseem Akram
 
-**Software all-rounder** · Security tooling · AI agents · Reverse engineering
+**Software engineer · Security tooling · AI agents · Reverse engineering**
 
-I build security-focused developer tools and practical automation. My work centers on Rust, Elixir, React, AI agents, and proof-driven security research.
+I build practical, proof-driven systems in Rust, Elixir and React — from security research tools and reverse-engineering workflows to self-hosted AI agent platforms.
 
-## Current Focus
+## Active Projects
 
-- Building **Auto Bug Finder**
-- Designing AI-assisted security tooling
-- Rust and Elixir systems
-- Reverse engineering and defensive security
+| Project | Focus |
+| --- | --- |
+| **[WaseemOS](https://github.com/waseemostech/waseemos)** | Rust personal AI OS platform: terminal UI, embedded web workspace, model/tool orchestration, persistent sessions, automation and messaging adapters. |
+| **Auto Bug Finder** | AI-assisted security tooling and automated vulnerability discovery. |
 
-## Tech
+## Technical Focus
 
-`Rust` `Elixir` `React` `Security` `AI Agents` `Reverse Engineering` `Automation`
+- **Languages:** Rust, Elixir, React
+- **Domains:** Security tooling, defensive security, reverse engineering, AI agent systems, developer automation
+- **Engineering:** Reproducible builds, strict static analysis, evidence-backed verification
 
 ## Principles
 
-- Proof over demos
-- Clear, reproducible results
-- Practical tools over vanity projects
-- Security-first engineering
+- **Proof over demos** — every claim backed by a reproducible result.
+- **Real systems over wrappers** — working software, not stubs or mocked output.
+- **Security-first engineering** — least privilege, explicit boundaries, auditable behaviour.
 
 ---
 
