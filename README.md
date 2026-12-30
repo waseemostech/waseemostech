@@ -2,7 +2,7 @@
 
 # Muhammad Waseem Akram
 
-### Mobile Hardware & Software Engineer · 17 Years · Own Repair Shop · Systems / Security / AI Engineering
+### Mobile Hardware & Software Engineer / Systems / Security / AI Engineering
 
 *"I fix what is broken — from a dead phone on the bench to a failing distributed system."*
 
@@ -12,13 +12,13 @@
 
 ## The short version
 
-I am a hands-on engineer with **17 years of real-world mobile hardware and software repair experience**, running **my own mobile repair shop**. That work taught me the habit that defines everything I build: **diagnose the root cause, verify the fix, never guess.**
+I am a hands-on engineer with real-world mobile hardware and software repair experience** That work taught me the habit that defines everything I build: **diagnose the root cause, verify the fix, never guess.**
 
 Alongside the shop, I engineer software systems in **Rust, Elixir and React** — focused on **self-hosted AI agents, security tooling and reverse engineering**. Same discipline, different bench.
 
 ## Two crafts, one standard
 
-### Mobile hardware & software engineering — 17 years, own shop
+### Mobile hardware & software engineering 
 - **Independent shop owner:** day-to-day responsibility for real devices, real customers and real outcomes — not lab conditions.
 - **Hardware and software fault diagnosis:** board-level troubleshooting, device/software recovery, and end-to-end repair verification.
 - **Data and device safety first:** backup before intervention, exact model/build matching before any firmware or flashing work, no guesswork with voltages, pinouts or customer data.
